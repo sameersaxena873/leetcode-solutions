@@ -5,7 +5,7 @@ Contains topicwise list of solved problems.
 
 | Total Solved | Easy | Medium | Hard |
 | ---: | ---: | ---: | ---: |
-| 5 | 5 | 0 | 0 |
+| 6 | 6 | 0 | 0 |
 
 ## Activity
 
@@ -15,28 +15,30 @@ Contains topicwise list of solved problems.
 
 | Date | Problems |
 | --- | ---: |
-| 2026-12-30 | 5 |
+| 2026-12-30 | 6 |
 
 ## Top Tags
 
 | Tag | Problems | Coverage |
 | --- | ---: | ---: |
-| Array | 3 | 60% |
-| Hash Table | 2 | 40% |
-| Math | 2 | 40% |
-| Matrix | 1 | 20% |
-| Simulation | 1 | 20% |
-| Sorting | 1 | 20% |
-| String | 1 | 20% |
+| Array | 4 | 67% |
+| Hash Table | 2 | 33% |
+| Math | 2 | 33% |
+| Matrix | 1 | 17% |
+| Prefix Sum | 1 | 17% |
+| Simulation | 1 | 17% |
+| Sorting | 1 | 17% |
+| String | 1 | 17% |
 
 ## Topics
 
 | Topic | Problems |
 | --- | ---: |
-| [Array](Topics/array/) | 3 |
+| [Array](Topics/array/) | 4 |
 | [Hash Table](Topics/hash-table/) | 2 |
 | [Math](Topics/math/) | 2 |
 | [Matrix](Topics/matrix/) | 1 |
+| [Prefix Sum](Topics/prefix-sum/) | 1 |
 | [Simulation](Topics/simulation/) | 1 |
 | [Sorting](Topics/sorting/) | 1 |
 | [String](Topics/string/) | 1 |
