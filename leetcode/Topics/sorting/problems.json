@@ -1,0 +1,31 @@
+{
+  "version": 1,
+  "topic": {
+    "slug": "sorting",
+    "name": "Sorting",
+    "tagId": "61049"
+  },
+  "updatedAt": "2026-12-30T17:38:21.371Z",
+  "problems": [
+    {
+      "frontendId": "217",
+      "title": "Contains Duplicate",
+      "slug": "contains-duplicate",
+      "problemName": "0217-contains-duplicate",
+      "difficulty": "Easy",
+      "leetcodeUrl": "https://leetcode.com/problems/contains-duplicate/",
+      "folderPath": "leetcode/0217-contains-duplicate/",
+      "readmePath": "leetcode/0217-contains-duplicate/README.md",
+      "solutions": [
+        {
+          "language": "Python",
+          "extension": ".py",
+          "filename": "0217-contains-duplicate.py",
+          "path": "leetcode/0217-contains-duplicate/0217-contains-duplicate.py",
+          "sha": "ee699c0f88cf6d78c77c63da82183e3d36153d0f",
+          "lastSyncedAt": "2026-12-30T17:38:21.371Z"
+        }
+      ]
+    }
+  ]
+}
